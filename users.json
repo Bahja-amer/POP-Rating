@@ -1,0 +1,37 @@
+{
+    "bhja": {
+        "email": "bhja@email.com",
+        "password": "somethingsecure",
+        "profilePic": "uploads\/bhja.jpg"
+    },
+    "naama": {
+        "email": "naama@email.com",
+        "password": "naama123",
+        "profilePic": "uploads\/naama.png"
+    },
+    "nour": {
+        "password": "0000",
+        "email": "nour@g.com",
+        "profilePic": "images\/profile-icon.png"
+    },
+    "nour_Ali": {
+        "password": "2222",
+        "email": "na@gmail.com",
+        "profilePic": "images\/profile-icon.png"
+    },
+    "Omar": {
+        "password": "0000",
+        "email": "omar@gmail.com",
+        "profilePic": "images\/profile-icon.png"
+    },
+    "sarah": {
+        "password": "1234",
+        "email": "sarah@gmail.com",
+        "profilePic": "images\/profile-icon.png"
+    },
+    "Bahja_Amer": {
+        "password": "123456",
+        "email": "bb@gmail.com",
+        "profilePic": "images\/profile-icon.png"
+    }
+}

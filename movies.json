@@ -1,0 +1,204 @@
+{
+  "movies": [
+    {
+      "name": "Spider-Man: No Way Home",
+      "director": "Jon Watts",
+      "genre": "Action/Sci-fi",
+      "releaseDate": "2021",
+      "rating": "PG-13",
+      "timeDuration": "2h 28m",
+      "titlePoster": "spiderman-poster.jpg",
+      "titleTrailer": "spiderman-trailer.mp4",
+      "description": "With Spider-Man's identity now revealed, Peter asks Doctor Strange for help. When a spell goes wrong, dangerous foes from other worlds start to appear.",
+      "actors": [
+        "Tom Holland",
+        "Zendaya",
+        "Benedict Cumberbatch"
+      ],
+      "score": 9,
+      "averageRating": 8.8,
+      "isMovie": true,
+      "externalReviews": [
+        {
+          "site": "IMDb",
+          "url": "https://www.imdb.com/title/tt10872600/reviews"
+        },
+        {
+          "site": "Rotten Tomatoes",
+          "url": "https://www.rottentomatoes.com/m/spider_man_no_way_home"
+        },
+        {
+          "site": "Metacritic",
+          "url": "https://www.metacritic.com/movie/spider-man-no-way-home"
+        }
+      ]
+    },
+    {
+      "name": "Dune: Part Two",
+      "director": "Denis Villeneuve",
+      "genre": "Sci-fi/Adventure",
+      "releaseDate": "2024",
+      "rating": "PG-13",
+      "timeDuration": "2h 46m",
+      "titlePoster": "dune-poster.jpg",
+      "titleTrailer": "dune-trailer.mp4",
+      "description": "A journey of Paul Atreides, uniting with Chani and the Fremen while seeking revenge against those who destroyed his family.",
+      "actors": [
+        "Timoth\u00e9e Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson"
+      ],
+      "score": 8,
+      "averageRating": 8.5,
+      "isMovie": true,
+      "externalReviews": [
+        {
+          "site": "IMDb",
+          "url": "https://www.imdb.com/title/tt15239678/reviews"
+        },
+        {
+          "site": "Rotten Tomatoes",
+          "url": "https://www.rottentomatoes.com/m/dune_part_two"
+        },
+        {
+          "site": "Metacritic",
+          "url": "https://www.metacritic.com/movie/dune-part-two"
+        }
+      ]
+    },
+    {
+      "name": "Les Mis\u00e9rables",
+      "director": "Tom Hooper",
+      "genre": "Drama/Musical",
+      "releaseDate": "2012",
+      "rating": "PG-13",
+      "timeDuration": "2h 38m",
+      "titlePoster": "lesmis-poster.jpg",
+      "titleTrailer": "lesmis-trailer.mp4",
+      "description": "Jean Valjean, a former prisoner, is pursued by a ruthless policeman against the backdrop of post-revolutionary France.",
+      "actors": [
+        "Hugh Jackman",
+        "Anne Hathaway",
+        "Russell Crowe"
+      ],
+      "score": 9,
+      "averageRating": 8.7,
+      "isMovie": true,
+      "externalReviews": [
+        {
+          "site": "IMDb",
+          "url": "https://www.imdb.com/title/tt1707386/reviews"
+        },
+        {
+          "site": "Rotten Tomatoes",
+          "url": "https://www.rottentomatoes.com/m/les_miserables_2012"
+        },
+        {
+          "site": "Metacritic",
+          "url": "https://www.metacritic.com/movie/les-miserables"
+        }
+      ]
+    }
+  ],
+  "tvShows": [
+    {
+      "name": "Breaking Bad",
+      "director": "Vince Gilligan",
+      "genre": "Crime/Drama",
+      "releaseDate": "2008-2013",
+      "rating": "TV-MA",
+      "timeDuration": "5 seasons",
+      "titlePoster": "breakingbad-poster.jpg",
+      "titleTrailer": "breakingbad-trailer.mp4",
+      "description": "A high school chemistry teacher turned methamphetamine manufacturer partners with a former student to secure his family's future.",
+      "actors": [
+        "Bryan Cranston",
+        "Aaron Paul",
+        "Anna Gunn"
+      ],
+      "score": 10,
+      "averageRating": 9.5,
+      "isMovie": false,
+      "externalReviews": [
+        {
+          "site": "IMDb",
+          "url": "https://www.imdb.com/title/tt0903747/reviews"
+        },
+        {
+          "site": "Rotten Tomatoes",
+          "url": "https://www.rottentomatoes.com/tv/breaking_bad"
+        },
+        {
+          "site": "Metacritic",
+          "url": "https://www.metacritic.com/tv/breaking-bad"
+        }
+      ]
+    },
+    {
+      "name": "Friends",
+      "director": "David Crane, Marta Kauffman",
+      "genre": "Comedy/Romance",
+      "releaseDate": "1994-2004",
+      "rating": "TV-14",
+      "timeDuration": "10 seasons",
+      "titlePoster": "friends-poster.jpg",
+      "titleTrailer": "friends-trailer.mp4",
+      "description": "Follows the lives of six friends navigating work, life, and love in New York City.",
+      "actors": [
+        "Jennifer Aniston",
+        "Courteney Cox",
+        "Matthew Perry"
+      ],
+      "score": 9,
+      "averageRating": 8.9,
+      "isMovie": false,
+      "externalReviews": [
+        {
+          "site": "IMDb",
+          "url": "https://www.imdb.com/title/tt0108778/reviews"
+        },
+        {
+          "site": "Rotten Tomatoes",
+          "url": "https://www.rottentomatoes.com/tv/friends"
+        },
+        {
+          "site": "Metacritic",
+          "url": "https://www.metacritic.com/tv/friends"
+        }
+      ]
+    },
+    {
+      "name": "Mouse",
+      "director": "Choi Joon-bae",
+      "genre": "K-drama/Thriller",
+      "releaseDate": "2021",
+      "rating": "PG-13",
+      "timeDuration": "1 season",
+      "titlePoster": "mouse-poster.jpg",
+      "titleTrailer": "mouse-trailer.mp4",
+      "description": "A rookie police officer finds himself face-to-face with a serial killer as he tries to attain justice.",
+      "actors": [
+        "Lee Seung-gi",
+        "Lee Hee-joon",
+        "Park Ju-hyun"
+      ],
+      "score": 8,
+      "averageRating": 8.6,
+      "isMovie": false,
+      "externalReviews": [
+        {
+          "site": "IMDb",
+          "url": "https://www.imdb.com/title/tt14089594/reviews"
+        },
+        {
+          "site": "Rotten Tomatoes",
+          "url": "https://www.rottentomatoes.com/tv/mouse"
+        },
+        {
+          "site": "Metacritic",
+          "url": "https://www.metacritic.com/tv/mouse"
+        }
+      ]
+    }
+  ]
+}

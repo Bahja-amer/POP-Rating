@@ -1,0 +1,55 @@
+{
+    "favorites": [
+        {
+            "username": "bhja",
+            "title": "Spider-Man: No Way Home",
+            "type": "movie",
+            "link": "movieDetails.php?title=Spider-Man%3A+No+Way+Home"
+        },
+        {
+            "username": "bhja",
+            "title": "Breaking Bad",
+            "type": "tv",
+            "link": "tvshowDetails.php?title=Breaking+Bad"
+        }
+    ],
+    "bhja": [
+        {
+            "title": "Les Mis\u00e9rables",
+            "type": "movie"
+        },
+        {
+            "title": "Mouse",
+            "type": "tv"
+        }
+    ],
+    "naama": [],
+    "nour_Ali": [
+        {
+            "title": "Mouse",
+            "type": "tv"
+        }
+    ],
+    "Omar": [
+        {
+            "title": "Breaking Bad",
+            "type": "tv"
+        }
+    ],
+    "sarah": [
+        {
+            "title": "Mouse",
+            "type": "tv"
+        }
+    ],
+    "Bahja_Amer": [
+        {
+            "title": "Mouse",
+            "type": "tv"
+        },
+        {
+            "title": "Les Mis\u00e9rables",
+            "type": "movie"
+        }
+    ]
+}

@@ -1,0 +1,3 @@
+{"username":"hafeez","password":"123","email":"hafeezu@gmail.com"}
+{"username":"ismail","password":"123","email":"ismail@gmail.com"}
+{"username":"bhja","password":"1234","email":"bb@gmail.com"}

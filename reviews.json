@@ -1,0 +1,76 @@
+{
+    "reviews": [
+        {
+            "title": "Mouse",
+            "authorName": "sarah",
+            "score": "10",
+            "content": "I never saw the plot coming...truly a mystery masterpiece :)"
+        },
+        {
+            "title": "Breaking Bad",
+            "authorName": "Omar",
+            "score": "10",
+            "content": "I've watched so many series' but no Series can give me the Thrill, Joy and Fun like Breaking Bad "
+        },
+        {
+            "title": "Mouse",
+            "authorName": "nour_Ali",
+            "score": "10",
+            "content": "This was my First K-Drama, I LOVED IT!!! it kept me on the edge of my seat throughout the series "
+        },
+        {
+            "title": "Dune: Part Two",
+            "authorName": "naama",
+            "score": "2",
+            "content": "Walking into the cinema I was looking forward for this movie, but it's safe to say i was really disappointed walking out. It was too long!! "
+        },
+        {
+            "title": "Les Mis\u00e9rables",
+            "authorName": "bhja",
+            "score": "9",
+            "content": "A near three-hour epic that one wishes was longer. The songs and emotions will be stuck with you long after you watch this film. However, I just wish it adapted the original novel better. "
+        },
+        {
+            "title": "Friends",
+            "authorName": "bhja",
+            "score": "10",
+            "content": "This is my favorite TV-show of all time!"
+        },
+        {
+            "authorName": "Ahmed Ali",
+            "title": "Dune: Part Two",
+            "content": "I enjoyed the movie a lot, the visuals were stunning and so was the acting. However, the movie was too long and a bit boring in some parts.",
+            "score": 6
+        },
+        {
+            "authorName": "Sarah Jason",
+            "title": "Friends",
+            "content": "Friends is my comfort show, I can binge watch it all in one night!! Truly one of the best sit-coms and also you feel so connected to all the characters!!!!",
+            "score": 10
+        },
+        {
+            "authorName": "John Adam",
+            "title": "Breaking Bad",
+            "content": "\"Breaking Bad\" isn't just a web series; it's a cultural phenomenon that has left an indelible mark on television history. I was hooked all the way",
+            "score": 8
+        },
+        {
+            "authorName": "Gabriella Snow",
+            "title": "Les Mis\u00e9rables",
+            "content": "I am out of words. I don't think I have seen any movie more perfect than it. An Epic Masterpiece that is hidden beneath the grounds of mainstream movies only to be discovered by True Cinephiles.",
+            "score": 7
+        },
+        {
+            "authorName": "Omar Ali",
+            "title": "Spider-Man: No Way Home",
+            "content": "In a word, amazing!!!!!!! In other words, it\u2019s the kind of experience that you have to see to believe!!!! Packed with action, emotion, and surprises.",
+            "score": 9
+        },
+        {
+            "authorName": "Charlotte Brown",
+            "title": "Mouse",
+            "content": "I have finished 20 episodes of this masterpiece kdrama and didn't regret watching it. In the middle of every episode I experience an emotional rollercoaster and completely dives me into the ocean of curious, anger, pain, sad, excitement and joy.",
+            "score": 8
+        }
+    ]
+}
